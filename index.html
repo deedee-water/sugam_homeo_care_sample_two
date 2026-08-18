@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sugam Homeo Care — Modern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home">
+    <span class="logo">✦</span>
+    <span><strong>Sugam</strong><small>Homeo Care</small></span>
+  </a>
+  <nav>
+    <a href="#doctors">Doctors</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="nav-cta" href="#booking">Book Appointment</a>
+  </nav>
+  <button class="menu" aria-label="Open menu">☰</button>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">MODERN HOMEOPATHY CARE</span>
+      <h1>Gentle care.<br><em>Stronger you.</em></h1>
+      <p>Personalised homeopathic consultations designed around you — at the clinic, by phone, or online.</p>
+      <div class="actions">
+        <a class="button primary" href="#booking">Book an Appointment</a>
+        <a class="text-link" href="#doctors">Meet our doctors →</a>
+      </div>
+      <div class="quick-facts">
+        <span>✓ Two experienced doctors</span>
+        <span>✓ Online & in-person</span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="blob blob-one"></div>
+      <div class="blob blob-two"></div>
+      <div class="hero-image">Clinic / Doctor<br>Photo</div>
+      <div class="pill-card">
+        <span class="mini-icon">♡</span>
+        <div><strong>Personalised care</strong><small>Because every patient is different.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="value">
+      <span>01</span><div><h3>Natural & thoughtful</h3><p>Care focused on the individual, not just the symptom.</p></div>
+    </div>
+    <div class="value">
+      <span>02</span><div><h3>Easy to access</h3><p>Choose a clinic visit, phone call, or Google Meet.</p></div>
+    </div>
+    <div class="value">
+      <span>03</span><div><h3>Simple booking</h3><p>Pick a doctor and an available time in a few clicks.</p></div>
+    </div>
+  </section>
+
+  <section id="doctors" class="section doctors-section">
+    <div class="section-intro">
+      <span class="eyebrow">OUR DOCTORS</span>
+      <h2>People behind<br>your care.</h2>
+      <p>Replace these sample profiles with the clinic's actual doctor information.</p>
+    </div>
+    <div class="doctor-list">
+      <article class="doctor">
+        <div class="doctor-photo">Ramalingam B<br>Photo</div>
+        <div class="doctor-info">
+          <span>HOMEOPATHY PHYSICIAN</span>
+          <h3>Dr. Ramalingam B</h3>
+          <p>BHMS MD · 10+ years experience</p>
+          <a href="#booking">Book consultation →</a>
+        </div>
+      </article>
+      <article class="doctor">
+        <div class="doctor-photo">Gokul R<br>Photo</div>
+        <div class="doctor-info">
+          <span>HOMEOPATHY PHYSICIAN</span>
+          <h3>Dr. Gokul R</h3>
+          <p>BHMS MD · 8+ years experience</p>
+          <a href="#booking">Book consultation →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="services" class="section services-section">
+    <div class="section-intro">
+      <span class="eyebrow">CONSULTATION OPTIONS</span>
+      <h2>Care on your terms.</h2>
+    </div>
+    <div class="service-grid">
+      <article><b>01</b><h3>Visit the clinic</h3><p>Meet your doctor in person at your selected appointment time.</p></article>
+      <article><b>02</b><h3>Google Meet</h3><p>Receive a secure meeting link with your appointment confirmation.</p></article>
+      <article><b>03</b><h3>Phone call</h3><p>Choose a phone consultation when that is more convenient.</p></article>
+    </div>
+  </section>
+
+  <section id="booking" class="booking-section">
+    <div class="booking-copy">
+      <span class="eyebrow">APPOINTMENT</span>
+      <h2>Let's find a time<br>that works for you.</h2>
+      <p>This sample shows the intended booking experience. The final version will connect to the clinic's calendar and mobile notifications.</p>
+    </div>
+    <div class="booking-card" id="bookingCard">
+      <label>Choose doctor
+        <select id="doctor"><option value="Ramalingam B">Dr. Ramalingam B</option><option value="Gokul R">Dr. Gokul R</option></select>
+      </label>
+      <label>Choose date
+        <input id="date" type="date">
+      </label>
+      <label>Available time</label>
+      <div id="timeSlots" class="time-slots"></div>
+      <label>Consultation type</label>
+      <div class="choices" id="consultationTypes">
+        <button type="button" class="selected" data-type="Offline Consultation">Offline Consultation</button>
+        <button type="button" data-type="Google Meet">Google Meet</button>
+        <button type="button" data-type="Phone Call">Phone Call</button>
+      </div>
+      <label>Your name
+        <input id="patientName" type="text" placeholder="Full name">
+      </label>
+      <label>Mobile number
+        <input id="patientMobile" type="tel" placeholder="+91">
+      </label>
+      <button type="button" id="continueBtn" class="button primary full">Confirm Appointment</button>
+      <p id="bookingMessage" class="booking-message" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div><span class="eyebrow">ABOUT THE CLINIC</span><h2>Thoughtful care,<br>without the complexity.</h2></div>
+    <p>Replace this section with the clinic's story, philosophy, location, timings and doctors' qualifications.</p>
+  </section>
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="footer-brand">
+    <strong>Sugam Homeo Care</strong>
+    <span>Homeo Care</span>
+  </div>
+  <div class="footer-contact">
+    <div class="footer-address">
+      <strong>Visit us</strong>
+      <span>123 Sample Street, Chennai, Tamil Nadu</span>
+      <span>Clinic Registration No.: <b>REG-000000</b></span>
+    </div>
+    <div class="footer-links">
+      <strong>Contact us</strong>
+      <a href="https://wa.me/916380263020" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="tel:+916380263020">☎ Phone</a>
+      <a href="mailto:clinic@example.com">✉ Email</a>
+      <a href="https://instagram.com/" target="_blank" rel="noopener">◎ Instagram</a>
+    </div>
+  </div>
+  <small class="footer-note">© 2026 Sugam Homeo Care · All rights reserved.</small>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
